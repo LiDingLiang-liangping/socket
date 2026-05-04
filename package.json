@@ -1,0 +1,12 @@
+{
+  "name": "cloudlink-v4-server",
+  "version": "1.0.0",
+  "description": "CloudLink V4 WebSocket 服务器",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
